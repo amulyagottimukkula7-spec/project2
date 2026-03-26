@@ -1,0 +1,20 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 300px;
+    height: 300px;
+    border: 10px solid black;
+    background-image: url(./assets/WhatsApp\ Image\ 2026-03-26\ at\ 10.08.33\ PM\ \(1\).jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.text{
+    display: none;
+}
+.container:hover>.text{
+    display: block;
+    background-color: red;
+}
